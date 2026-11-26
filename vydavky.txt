@@ -1,0 +1,46 @@
+1500.00;vyplata;prijem;5;12;2025
+-450.00;najom;bydlenie;10;12;2025
+-300.00;vianocne darceky;ostatne;20;12;2025
+1500.00;vyplata;prijem;5;1;2026
+-450.00;najom;bydlenie;10;1;2026
+-120.00;nakup Tesco;potraviny;8;1;2026
+-60.00;elektrina;energie;12;1;2026
+-35.00;kino;zabava;17;1;2026
+-300.00;oprava auta;doprava;20;1;2026
+-85.00;nakup Lidl;Potraviny;24;1;2026
+-40.00;benzin;doprava;28;1;2026
+-160.00;darceky;ostatne;30;1;2026
+1500.00;vyplata;prijem;5;2;2026
+-140.00;nakup Tesco;potraviny;7;2;2026
+-450.00;najom;bydlenie;10;2;2026
+-65.00;elektrina;energie;12;2;2026
+-90.00;restauracia;zabava;14;2;2026
+-410.00;pneumatiky;doprava;19;2;2026
+-130.00;nakup Lidl;potraviny;21;2;2026
+-45.00;benzin;doprava;25;2;2026
+-120.00;zubar;zdravie;27;2;2026
+-150.00;oblecenie;ostatne;28;2;2026
+1500.00;vyplata;prijem;5;3;2026
+-160.00;nakup Tesco;potraviny;6;3;2026
+-450.00;najom;bydlenie;10;3;2026
+-70.00;elektrina;energie;12;3;2026
+-200.00;listky na koncert;zabava;15;3;2026
+-150.00;nakup Lidl;potraviny;20;3;2026
+-55.00;benzin;doprava;23;3;2026
+-815.00;novy telefon;ostatne;26;3;2026
+1500.00;vyplata;prijem;5;4;2026
+-180.00;nakup Tesco;potraviny;8;4;2026
+-450.00;najom;bydlenie;10;4;2026
+-75.00;elektrina;energie;12;4;2026
+-160.00;nakup Lidl;potraviny;13;4;2026
+-1325.00;dovolenka pri mori;zabava;18;4;2026
+-60.00;benzin;doprava;27;4;2026
+1500.00;vyplata;prijem;5;5;2026
+-450.00;najom;bydlenie;10;5;2026
+-150.00;nakup Tesco;potraviny;9;5;2026
+-65.00;elektrina;energie;12;5;2026
+300.00;brigada;prijem;15;5;2026
+-140.00;nakup Lidl;potraviny;19;5;2026
+-700.00;servis auta;doprava;22;5;2026
+-50.00;benzin;doprava;26;5;2026
+-40.00;kino;zabava;30;5;2026
